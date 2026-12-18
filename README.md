@@ -1,6 +1,6 @@
 # PS2 Web Recomp
 
-This is my browser port of **Devil May Cry 3**. The game's Emotion Engine code is translated ahead of time into C++ and compiled to WebAssembly, while a runtime emulates the rest of the PlayStation 2 and draws with WebGPU.
+This is Brando-karim's browser port of **Devil May Cry 3**. The game's Emotion Engine code is translated ahead of time into C++ and compiled to WebAssembly, while a runtime emulates the rest of the PlayStation 2 and draws with WebGPU.
 
 <p align="center">
   <img src="docs/media/demo.gif" alt="Devil May Cry 3 running in a browser" width="640">
